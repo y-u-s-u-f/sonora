@@ -47,6 +47,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - With repeat off, the queue of an album or playlist playing through Soloist or another Spotify device ends with its last song instead of listing the whole collection a second time.
 - Deezer favorites past the first 2000 show up under Songs, and their songs have a filled heart everywhere.
 - An internet radio station plays for as long as you listen, where it used to stop after a few hours.
+- A song paused in its last seconds with nothing queued after it plays on when you resume it, instead of staying stuck.
 
 ## [0.51.1] - 2026-12-01
 
